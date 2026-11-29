@@ -4,11 +4,7 @@ import {
   CalendarDays,
   MapPin,
   Code2,
-  Rocket,
-  BrainCircuit,
-  Database,
-  ArrowUpRight,
-  Layers3,
+  
 } from "lucide-react";
 
 const experiences = [

@@ -1,12 +1,10 @@
 import React from 'react'
-import bg from "../files/aboutbg.jpg"
-import bg1 from "../files/programming-code-cocodingbg.avif"
+
 
 import {
   Terminal,
   Code2,
   BrainCircuit,
-  ArrowUpRight,
 } from "lucide-react";
 
 const AboutMe = () => {

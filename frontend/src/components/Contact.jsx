@@ -6,7 +6,6 @@ import {
   Mail,
   MessageCircle,
   Send,
-  ArrowUpRight,
   Sparkles,
 } from "lucide-react";
 
