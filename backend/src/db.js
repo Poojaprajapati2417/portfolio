@@ -1,17 +1,20 @@
-import mongoose from "mongoose"
-const DB_NAME="portfolioContacts"
 
+import mongoose from "mongoose";
 
-const connectDB=async()=>{
-    try {
-        const connectioninstance=await mongoose.connect(`${process.env.MONGO_URI}${DB_NAME}`)
-        console.log(`MONGODB CONNECT!! DB HOST: ${connectioninstance.connection.host}`)
-    } 
-    catch (error) {
-        console.log(`MongoDB connection error${error}`)
-        process.exit(1)
-    }}
+const connectDB = async () => {
+  try {
+    const connection = await mongoose.connect(
+      process.env.MONGO_URI,
+      { dbName: "portfolioContacts" }
+    );
 
-    
+    console.log(
+      `MongoDB connected: ${connection.connection.host}`
+    );
+  } catch (error) {
+    console.error("MongoDB connection error:", error);
+    throw error;
+  }
+};
 
-export default connectDB
+export default connectDB;
