@@ -2,7 +2,6 @@
 import React, { useState } from "react";
 import { skillsData } from "../data";
 import {
-  Cpu,
   Code2,
   Layers3,
   ArrowUpRight,

@@ -2,11 +2,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  ArrowUpRight,
-  ExternalLink,
-  Code2,
-  BriefcaseBusiness,
-  UserRound,
+ 
   Layers3,
 } from "lucide-react";
 
