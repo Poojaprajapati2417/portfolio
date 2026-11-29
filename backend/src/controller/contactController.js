@@ -1,4 +1,4 @@
-import ContactModel from "../model/ContactModel.js";
+import ContactModel from "../model/contactModel.js";
 
 import sendMail from "../utils/sendMail.js";
 
