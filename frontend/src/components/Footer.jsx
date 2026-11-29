@@ -1,12 +1,9 @@
-import { Facebook, Twitter, Linkedin, Instagram, Phone, Mail, MapPin } from "lucide-react";
+import {  Phone, Mail, MapPin } from "lucide-react";
 import { FaLinkedin } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa";
 
 
-import footlogo from "../files/contact.png";
-import bgPng from "../files/contact2.png"; // ✅ background image
-import topStrip from "../files/lotus.jpg"; // <-- ⭐ apna tree wala png
-import skills from "../components/Skills.jsx"
+
 
 const Footer = () => {
   return (

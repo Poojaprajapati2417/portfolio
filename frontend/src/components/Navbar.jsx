@@ -2,12 +2,6 @@
 import { useState, useEffect } from "react";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-
-export default function Navbar() {
-  const [isOpen, setIsOpen] = useState(false);
-  const [active, setActive] = useState("Home");
-  const [scrolled, setScrolled] = useState(false);
-
   const navItems = [
     { name: "Home", href: "#hero" },
     { name: "About", href: "#about" },
@@ -15,6 +9,12 @@ export default function Navbar() {
     { name: "Projects", href: "#project" },
     { name: "Experience", href: "#experience" },
   ];
+export default function Navbar() {
+  const [isOpen, setIsOpen] = useState(false);
+  const [active, setActive] = useState("Home");
+  const [scrolled, setScrolled] = useState(false);
+
+
 
   useEffect(() => {
     const handleScroll = () => {
